@@ -202,7 +202,7 @@ export default function App() {
             <View style={styles.footerRow}>
               <Text style={styles.footerText}>© 2026 </Text>
               <TouchableOpacity onPress={() => Linking.openURL('https://github.com/chrikar')}>
-                <Text style={styles.footerLink}>Christos Kargas</Text>
+                <Text style={styles.footerLink}>chrikar</Text>
               </TouchableOpacity>
             </View>
           </View>
